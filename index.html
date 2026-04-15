@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Геометричний калькулятор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Геометричний калькулятор</h1>
+
+  <div class="shapes-container">
+    <div class="shape-block">
+      <h2>Круг</h2>
+      <img src="circle.png" alt="Коло">
+      <form>
+        <label>Радіус (см):</label>
+        <input type="number" id="R">
+        <input type="button" value="Обчислити" onclick="calcCircle()">
+      </form>
+      <div id="resultCircle"></div>
+    </div>
+
+    <div class="shape-block">
+      <h2>Квадрат</h2>
+      <img src="square.png" alt="Квадрат">
+      <form>
+        <label>Сторона a (см):</label>
+        <input type="number" id="A">
+        <input type="button" value="Обчислити" onclick="calcSquare()">
+      </form>
+      <div id="resultSquare"></div>
+    </div>
+
+    <div class="shape-block">
+      <h2>Прямокутник</h2>
+      <img src="rectangle.png" alt="Прямокутник">
+      <form>
+        <label>Сторона a (см):</label>
+        <input type="number" id="Ra">
+        <label>Сторона b (см):</label>
+        <input type="number" id="Rb">
+        <input type="button" value="Обчислити" onclick="calcRectangle()">
+      </form>
+      <div id="resultRectangle"></div>
+    </div>
+
+    <div class="shape-block">
+      <h2>Трикутник</h2>
+      <img src="triangle.png" alt="Трикутник">
+      <form>
+        <label>Сторона a (см):</label>
+        <input type="number" id="Ta">
+        <label>Сторона b (см):</label>
+        <input type="number" id="Tb">
+        <label>Сторона c (см):</label>
+        <input type="number" id="Tc">
+        <input type="button" value="Обчислити" onclick="calcTriangle()">
+      </form>
+      <div id="resultTriangle"></div>
+    </div>
+  </div>
+
+  <script src="circle.js"></script>
+  <script src="square.js"></script>
+  <script src="rectangle.js"></script>
+  <script src="triangle.js"></script>
+</body>
+</html>
